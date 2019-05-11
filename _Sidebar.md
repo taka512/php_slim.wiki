@@ -2,4 +2,4 @@
 
 ## OpenAPI
 
-http://zircote.com/swagger-php/
+* [Open API](open_api)
