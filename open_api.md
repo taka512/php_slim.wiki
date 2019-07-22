@@ -10,7 +10,7 @@ open api basic structure
 
 https://swagger.io/docs/specification/basic-structure/
 
-data type
+data type and format
 
 https://swagger.io/specification/#dataTypes
 
@@ -26,14 +26,23 @@ https://swagger.io/specification/#dataTypes
   * api version
   * semantic versioning with a three-part version number. The available versions are 3.0.0, 3.0.1, and 3.0.2; they are functionally the same.
 
+example
+```
+info:
+  title: Sample API
+  description: Optional multiline or single-line description in [CommonMark](http://commonmark.org/help/) or HTML.
+  version: 0.1.9
+```
+
 ### servers
 
 https://swagger.io/docs/specification/api-host-and-base-path/
 
 * url
-  * api server url
+  * specifies the api server and base URL
+  * define one or several servers, such as production and sandbox
 * description
-  * api server description: develop, production.. etc
+  * api server description: 「for develop」, 「for production」.. etc
 * variables
   * url part variables
   * for example
@@ -56,9 +65,11 @@ servers:
         default: https
 ```
 
-## entpoint
+## Paths and Operations
 
 The paths section defines individual endpoints (paths) in your API
+
+
 
 ## component
 
