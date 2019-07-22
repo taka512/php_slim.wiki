@@ -4,6 +4,10 @@ OpenApi for PHP document
 
 http://zircote.com/swagger-php/
 
+# example
+
+https://github.com/zircote/swagger-php/tree/master/Examples
+
 # project Info
 
 ## OA INFO, SERVER
