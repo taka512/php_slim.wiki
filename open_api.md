@@ -28,9 +28,22 @@ https://swagger.io/specification/#dataTypes
 
 ### servers
 
+https://swagger.io/docs/specification/api-host-and-base-path/
+
 * url
 * description
 
+## entpoint
+
+The paths section defines individual endpoints (paths) in your API
+
+## component
+
+components/schemas section lets you define common data structures used in your API
+
+## authentication
+
+https://swagger.io/docs/specification/authentication/
 
 # project Info
 
