@@ -36,7 +36,6 @@ https://swagger.io/docs/specification/api-host-and-base-path/
   * api server description: develop, production.. etc
 * variables
   * url part variables
-  * scheme,port..etc
   * for example
 ```
 servers:
