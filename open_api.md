@@ -1,9 +1,3 @@
-# Open API
-
-OpenApi for PHP document
-
-http://zircote.com/swagger-php/
-
 # Open Api Doc Structure
 
 open api basic structure
@@ -14,9 +8,9 @@ data type and format
 
 https://swagger.io/specification/#dataTypes
 
-## meta data
+# meta data
 
-### info
+## info
 
 * title
   * api name
@@ -34,7 +28,7 @@ info:
   version: 0.1.9
 ```
 
-### servers
+## servers
 
 https://swagger.io/docs/specification/api-host-and-base-path/
 
@@ -123,9 +117,3 @@ components/schemas section lets you define common data structures used in your A
 ## authentication
 
 https://swagger.io/docs/specification/authentication/
-
-# project Info
-
-## OA INFO, SERVER
-
-https://github.com/taka512/php_slim/blob/master/src/Controller/Api/HomeController.php
