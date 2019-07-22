@@ -31,7 +31,31 @@ https://swagger.io/specification/#dataTypes
 https://swagger.io/docs/specification/api-host-and-base-path/
 
 * url
+  * api server url
 * description
+  * api server description: develop, production.. etc
+* variables
+  * url part variables
+  * scheme,port..etc
+  * for example
+```
+servers:
+  - url: {schema}://{customerId}.saas-app.com:{port}/v2
+    variables:
+      customerId:
+        default: demo
+        description: Customer ID assigned by the service provider
+      port:
+        enum:
+          - '443'
+          - '8443'
+        default: '443'
+      schema:
+        enum:
+          - https
+          - http
+        default: https
+```
 
 ## entpoint
 
