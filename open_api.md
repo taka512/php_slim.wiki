@@ -64,7 +64,10 @@ servers:
 
 The paths section defines individual endpoints (paths) in your API
 
-* path
+* paths
+  * https://swagger.io/docs/specification/describing-parameters/#path-parameters
+  * query string path
+    * https://swagger.io/docs/specification/describing-parameters/#query-parameters
 * tags
   * grouping tag name
   * https://swagger.io/docs/specification/grouping-operations-with-tags/
@@ -72,6 +75,8 @@ The paths section defines individual endpoints (paths) in your API
   * Paths may have an optional short summary 
 * description
   * longer description for documentation purposes
+* externalDocs
+  * used to reference an external resource that contains additional documentation
 
 example
 ```
