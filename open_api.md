@@ -45,19 +45,14 @@ https://swagger.io/docs/specification/api-host-and-base-path/
   * api server description: 「for develop」, 「for production」.. etc
 * variables
   * url part variables
-  * for example
+
+example
 ```
 servers:
-  - url: {schema}://{customerId}.saas-app.com:{port}/v2
+  -
+    url: '{schema}://localhost'
+    description: 'local develop server'
     variables:
-      customerId:
-        default: demo
-        description: Customer ID assigned by the service provider
-      port:
-        enum:
-          - '443'
-          - '8443'
-        default: '443'
       schema:
         enum:
           - https
