@@ -41,9 +41,9 @@ https://swagger.io/docs/specification/api-host-and-base-path/
 * url
   * specifies the api server and base URL
   * define one or several servers, such as production and sandbox
-* description
+* description(optional)
   * api server description: 「for develop」, 「for production」.. etc
-* variables
+* variables(optional)
   * url part variables
 
 example
@@ -69,15 +69,19 @@ The paths section defines individual endpoints (paths) in your API
     * https://swagger.io/docs/specification/describing-parameters/#path-parameters
   * query string path
     * https://swagger.io/docs/specification/describing-parameters/#query-parameters
-* tags
+* operationId
+  * unique string used to identify an operation
+* tags(optional)
   * grouping tag name
     * https://swagger.io/docs/specification/grouping-operations-with-tags/
 * summary(optional)
   * Paths may have an optional short summary 
-* description
+* description(optional)
   * longer description for documentation purposes
-* externalDocs
+* externalDocs(optional)
   * used to reference an external resource that contains additional documentation
+* deprecated(optional)
+  * Ymark specific operations as deprecated to indicate that they should be transitioned out of usage
 
 example
 ```
