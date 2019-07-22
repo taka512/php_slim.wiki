@@ -54,7 +54,7 @@ servers:
         default: https
 ```
 
-## Paths and Operations
+# Paths and Operations
 
 The paths section defines individual endpoints (paths) in your API
 
@@ -110,10 +110,10 @@ paths:
         url: http://api.example.com/docs/user-operations/
 ```
 
-## component
+# component
 
 components/schemas section lets you define common data structures used in your API
 
-## authentication
+# authentication
 
 https://swagger.io/docs/specification/authentication/
