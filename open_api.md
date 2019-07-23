@@ -134,6 +134,8 @@ paths:
 
 Request bodies are typically used with “create” and “update” operations (POST, PUT, PATCH).
 
+https://swagger.io/docs/specification/describing-request-body/
+
 ```
 paths:
   /pets:
@@ -152,6 +154,11 @@ components:
             $ref: '#/components/schemas/Pet'
 ```
 
+## responses
+
+API specification needs to specify the responses for all API operations
+
+https://swagger.io/docs/specification/describing-responses/
 
 # authentication
 
