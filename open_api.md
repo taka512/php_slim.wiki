@@ -114,6 +114,45 @@ paths:
 
 components/schemas section lets you define common data structures used in your API
 
+## parameters
+
+* Common Parameters for Various Paths
+
+```
+components:
+  parameters:
+    offset:
+      in: query
+paths:
+  /users:
+    get:
+      parameters:
+        - $ref: '#/components/parameters/offset'
+```
+
+## requestBody
+
+Request bodies are typically used with “create” and “update” operations (POST, PUT, PATCH).
+
+```
+paths:
+  /pets:
+    post:
+      summary: Add a new pet
+      requestBody:
+        $ref: '#/components/requestBodies/PetBody'
+components:
+  requestBodies:
+    PetBody:
+      description: A JSON object containing pet information
+      required: true
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Pet'
+```
+
+
 # authentication
 
 https://swagger.io/docs/specification/authentication/
