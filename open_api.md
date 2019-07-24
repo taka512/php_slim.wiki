@@ -185,7 +185,7 @@ components:
             $ref: '#/components/schemas/Error'
 ```
 
-## Data Models (Schemas)
+## schemas
 
 /components/schemas/xxx data model definition
 
