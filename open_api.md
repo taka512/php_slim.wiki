@@ -185,6 +185,19 @@ components:
             $ref: '#/components/schemas/Error'
 ```
 
+## Data Models (Schemas)
+
+/components/schemas/xxx data model definition
+
+https://swagger.io/docs/specification/data-models/
+
+* Data Types
+  * https://swagger.io/docs/specification/data-models/data-types/
+* Enums
+  * https://swagger.io/docs/specification/data-models/enums/
+* Dictionaries, HashMaps and Associative Arrays
+  * https://swagger.io/docs/specification/data-models/dictionaries/
+
 # authentication
 
 https://swagger.io/docs/specification/authentication/
