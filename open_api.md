@@ -157,8 +157,33 @@ components:
 ## responses
 
 API specification needs to specify the responses for all API operations
+If multiple operations return the same response (status code and data), you can define it in the responses section of the global components object and then reference that definition via $ref at the operation level. This is useful for error responses with the same status codes and response body.
 
 https://swagger.io/docs/specification/describing-responses/
+
+```
+paths:
+  /users:
+    get:
+      summary: Gets a list of users.
+      response:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ArrayOfUsers'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+components:
+  responses:
+    NotFound:
+      description: The specified resource was not found
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+```
 
 # authentication
 
