@@ -1,7 +1,6 @@
 # clientコードを触る前に学ぶべき事
 
 client環境はreact/typescript/babel/webpackの要素で構成されています。
-一気に学ぼうとすると、混乱しますので順を追って学ぶ術を記述します
 
 ## react
 
