@@ -1,15 +1,15 @@
-# reactによるclientコードの学習
+# client code learning
 
-client環境はreact/typescript/babel/webpackの要素で構成されています。
+client code is configured with react/typescript/babel/webpack
 
 ## react
 
-動かす前に、reactがどいうものなのか知ると良いです。本家のチュートリアルが解りやすいです  
+tutorial is easy to understand about react
 https://reactjs.org/tutorial/tutorial.html
 
-## react開発環境
+## react development environment
 
-ローカル環境にnode/npmを入れましょう。バージョンは最新版をインストールします
+install latest version of node / npm in your local environment
 
 **node/npm**  
 https://qiita.com/tabolog/items/da18143e70f40e356b5d
