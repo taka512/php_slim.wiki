@@ -1,4 +1,4 @@
-# clientコードを触る前に学ぶべき事
+# reactによるclientコードの学習
 
 client環境はreact/typescript/babel/webpackの要素で構成されています。
 
