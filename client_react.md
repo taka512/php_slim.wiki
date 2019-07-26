@@ -4,7 +4,7 @@ client code is configured with react/typescript/babel/webpack
 
 ## react
 
-tutorial is easy to understand about react
+tutorial is easy to understand about react  
 https://reactjs.org/tutorial/tutorial.html
 
 ## react development environment
@@ -14,21 +14,19 @@ install latest version of node / npm in your local environment
 **node/npm**  
 https://qiita.com/tabolog/items/da18143e70f40e356b5d
 
-babelはESxxを変換するツール/webpackは変換したjsを纏めるツールです。
-ビルド環境を学んでローカルでreactコードを書けるようになりましょう
+babel is a tool to convert ESxx. webpack is a tool to combine the converted js.
 
 **babel/webpack**  
 https://ics.media/entry/16028
 
-webpack-dev-serverはサンドボックス環境でサーバを立てる際に利用してます
+webpack-dev-server has to use when developing a server in the local environment
 
 **webpack-dev-server**  
 https://qiita.com/riversun/items/d27f6d3ab7aaa119deab
 
 ## redux
 
-reduxはreactのstateの機能を置き換えるライブラリとなります  
-react+redux(flux)のように状態管理ライブラリを組み合わせて実装します
+redux will be the library to replace the function of the state of react.   
 
 **redux**  
 https://redux.js.org/introduction/getting-started  
