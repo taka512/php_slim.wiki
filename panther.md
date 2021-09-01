@@ -133,8 +133,27 @@ $cookieJar->set($cookie);
 $client = new Client([], null, $cookieJar);
 ```
 
-## html scrapeing
+## Html Scraping
 
+### DomCrawler basic
+
+$domElement is [DOMElement](https://www.php.net/manual/ja/class.domelement.php) class
+
+```php
+$crawler = new Crawler($html);
+foreach ($crawler as $domElement) {
+}
+```
+
+### DomCrawler
+
+$crawler is [Crawler](https://github.com/symfony/dom-crawler/blob/5.3/Crawler.php) class
+
+```php
+$crawler->html();
+
+$crawler = $crawler->filter('body > p');
+```
 
 ### filterXPath
 
