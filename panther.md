@@ -133,6 +133,24 @@ $cookieJar->set($cookie);
 $client = new Client([], null, $cookieJar);
 ```
 
+## html scrapeing
+
+
+### filterXPath
+
+```
+$nodeValues = $crawler->filterXPath('//div[contains(@class, "rc")]')->each(function ($node, $i) {
+    return $node->text();
+});
+```
+
+### node
+
+```
+$node->text();
+$node->html();
+```
+
 
 ## debug
 
