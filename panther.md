@@ -28,3 +28,25 @@ $crawler = $client->waitForVisibility('#installing-the-framework');
 echo $crawler->filter('#installing-the-framework')->text();
 $client->takeScreenshot('screen.png'); // Yeah, screenshot!
 ```
+
+
+## debug
+
+
+```php
+$client = Client::createChromeClient(
+    [],
+    [],
+    [
+        'capabilities' => [
+            'goog:loggingPrefs' => [
+                'browser' => 'ALL', // calls to console.* methods
+                'performance' => 'ALL', // performance data
+            ],
+        ],
+    ]
+);
+$client->request('GET', '/');
+$consoleLogs = $client->getWebDriver()->manage()->getLog('browser'); // console logs 
+$performanceLogs = $client->getWebDriver()->manage()->getLog('performance');
+```
