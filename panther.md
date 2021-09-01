@@ -133,9 +133,11 @@ $cookieJar->set($cookie);
 $client = new Client([], null, $cookieJar);
 ```
 
-## Html Scraping
+## DomCrawler
 
-### DomCrawler basic
+$crawler is [Crawler](https://github.com/symfony/dom-crawler/blob/5.3/Crawler.php) class
+
+### basic
 
 $domElement is [DOMElement](https://www.php.net/manual/ja/class.domelement.php) class
 
@@ -145,14 +147,13 @@ foreach ($crawler as $domElement) {
 }
 ```
 
-### DomCrawler
-
-$crawler is [Crawler](https://github.com/symfony/dom-crawler/blob/5.3/Crawler.php) class
+### filter
 
 ```php
 $crawler->html();
-
 $crawler = $crawler->filter('body > p');
+$link = $crawler->filter('#sign-up')->link();
+$uri = $link->getUri();
 ```
 
 ### filterXPath
@@ -163,12 +164,6 @@ $nodeValues = $crawler->filterXPath('//div[contains(@class, "rc")]')->each(funct
 });
 ```
 
-### node
-
-```
-$node->text();
-$node->html();
-```
 
 
 ## debug
